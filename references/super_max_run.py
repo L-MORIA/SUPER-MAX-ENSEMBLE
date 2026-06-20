@@ -2,7 +2,7 @@
 2|"""SUPER MAX 3x3+1 — run 9+1 workers + primary/fallback arbiter"""
 3|import json, subprocess, sys, time, urllib.request
 4|
-5|LMS = r"C:\Users\User\.lmstudio\bin\lms.exe"
+5|LMS = os.path.join(os.path.expanduser("~"), ".lmstudio", "bin", "lms.exe")
 6|LM_API = "http://localhost:1234/v1"
 7|OLLAMA_API = "http://localhost:11434/api/generate"
 8|
